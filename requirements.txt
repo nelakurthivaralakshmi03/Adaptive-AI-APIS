@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+python-multipart
+pydantic
+pymupdf
+pytesseract
+pillow
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+celery[redis]

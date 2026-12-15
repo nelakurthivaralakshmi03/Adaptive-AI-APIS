@@ -1,0 +1,43 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.p12
+*.pfx
+
+# Python virtual environments
+/ai/
+.venv/
+venv/
+env/
+
+# Python caches, tests and builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Uploaded documents and generated indexes
+/uploads/
+/faiss_storage/
+
+# Local runtime files
+*.log
+celerybeat-schedule*
+celerybeat.pid
+.vercel/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
